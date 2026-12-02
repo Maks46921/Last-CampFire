@@ -1,0 +1,11 @@
+VERSION=2
+SRC=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1/identity.md
+SRC=D:\LastCampfire/.remember/core-memories.md
+SRC=D:\LastCampfire/.remember/today-2026-12-01.md
+SRC=D:\LastCampfire/.remember/now.md
+SRC=D:\LastCampfire/.remember/recent.md
+SRC=D:\LastCampfire/.remember/archive.md
+SRC=D:\LastCampfire/.remember
+SRC=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1/config.json
+SRC=/c/Users/User/.remember/config.json
+SRC=D:\LastCampfire/.remember/config.json

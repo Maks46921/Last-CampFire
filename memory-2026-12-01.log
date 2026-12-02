@@ -1,0 +1,119 @@
+22:39:28 [hook] session-start: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 REMEMBER_DIR=D:\LastCampfire/.remember
+22:39:28 [hook] session-start took 1s
+22:44:37 [hook] session-end: reason=other session=db214144-46c1-413f-910c-dffdd0e3a729
+22:44:38 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+22:44:38 [force] bypassing cooldown + min msgs
+22:44:38 [extract] session db214144-46c1-413f-910c-dffdd0e3a729
+22:44:39 [hook] session-start: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 REMEMBER_DIR=D:\LastCampfire/.remember
+22:44:39 [hook] session-start took 1s
+22:44:40 [extract] 51 exchanges (2 human)
+22:44:40 [haiku] calling (branch: master)
+22:44:41 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+22:44:41 [haiku] failure 1/3 on this span -- will retry next run
+22:44:41 [session-end] WARNING: save-session.sh --force exited 1 at session end -- this session's unsaved tail may be lost. See D:\LastCampfire/.remember/logs/autonomous/session-end-224437-2007.log for what save-session.sh itself logged.
+22:48:48 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+22:48:49 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+22:48:49 [extract] 17 exchanges (2 human)
+22:48:49 [extract] 2 human msgs < 3, skip
+22:51:06 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+22:51:07 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+22:51:07 [extract] 35 exchanges (2 human)
+22:51:07 [extract] 2 human < 3 but 35 exchanges >= 30, saving (agentic session)
+22:51:08 [haiku] calling (branch: master)
+22:51:08 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+22:51:08 [haiku] failure 1/3 on this span -- will retry next run
+22:53:11 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+22:53:11 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+22:53:12 [extract] 45 exchanges (2 human)
+22:53:12 [extract] 2 human < 3 but 45 exchanges >= 30, saving (agentic session)
+22:53:12 [haiku] calling (branch: master)
+22:53:13 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+22:53:13 [haiku] failure 1/3 on this span -- will retry next run
+22:55:13 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+22:55:13 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+22:55:14 [extract] 53 exchanges (2 human)
+22:55:14 [extract] 2 human < 3 but 53 exchanges >= 30, saving (agentic session)
+22:55:14 [haiku] calling (branch: master)
+22:55:15 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+22:55:15 [haiku] failure 1/3 on this span -- will retry next run
+22:57:31 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+22:57:32 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+22:57:32 [extract] 75 exchanges (2 human)
+22:57:32 [extract] 2 human < 3 but 75 exchanges >= 30, saving (agentic session)
+22:57:33 [haiku] calling (branch: master)
+22:57:33 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+22:57:34 [haiku] failure 1/3 on this span -- will retry next run
+22:59:36 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+22:59:36 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+22:59:37 [extract] 81 exchanges (2 human)
+22:59:37 [extract] 2 human < 3 but 81 exchanges >= 30, saving (agentic session)
+22:59:37 [haiku] calling (branch: master)
+22:59:38 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+22:59:38 [haiku] failure 1/3 on this span -- will retry next run
+23:01:42 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:01:43 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:01:43 [extract] 98 exchanges (2 human)
+23:01:43 [extract] 2 human < 3 but 98 exchanges >= 30, saving (agentic session)
+23:01:44 [haiku] calling (branch: master)
+23:01:45 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:01:45 [haiku] failure 1/3 on this span -- will retry next run
+23:29:35 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:29:35 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:29:36 [extract] 123 exchanges (4 human)
+23:29:37 [haiku] calling (branch: master)
+23:29:37 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:29:37 [haiku] failure 1/3 on this span -- will retry next run
+23:31:42 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:31:43 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:31:43 [extract] 128 exchanges (4 human)
+23:31:44 [haiku] calling (branch: master)
+23:31:44 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:31:44 [haiku] failure 1/3 on this span -- will retry next run
+23:36:35 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:36:36 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:36:36 [extract] 137 exchanges (4 human)
+23:36:37 [haiku] calling (branch: master)
+23:36:38 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:36:38 [haiku] failure 1/3 on this span -- will retry next run
+23:40:48 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:40:49 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:40:49 [extract] 141 exchanges (4 human)
+23:40:50 [haiku] calling (branch: master)
+23:40:51 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:40:51 [haiku] failure 1/3 on this span -- will retry next run
+23:44:54 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:44:54 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:44:55 [extract] 145 exchanges (4 human)
+23:44:56 [haiku] calling (branch: master)
+23:44:57 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:44:57 [haiku] failure 1/3 on this span -- will retry next run
+23:46:59 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:47:00 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:47:01 [extract] 162 exchanges (4 human)
+23:47:01 [haiku] calling (branch: master)
+23:47:02 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:47:02 [haiku] failure 1/3 on this span -- will retry next run
+23:49:11 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:49:11 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:49:12 [extract] 182 exchanges (4 human)
+23:49:13 [haiku] calling (branch: master)
+23:49:14 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:49:14 [haiku] failure 1/3 on this span -- will retry next run
+23:51:54 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:51:55 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:51:55 [extract] 191 exchanges (4 human)
+23:51:56 [haiku] calling (branch: master)
+23:51:57 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:51:57 [haiku] failure 1/3 on this span -- will retry next run
+23:53:58 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:53:59 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:53:59 [extract] 204 exchanges (4 human)
+23:54:00 [haiku] calling (branch: master)
+23:54:01 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:54:01 [haiku] failure 1/3 on this span -- will retry next run
+23:56:08 [hook] save-session: PROJECT_DIR=D:\LastCampfire PIPELINE_DIR=C:/Users/User/.claude/plugins/cache/claude-plugins-official/remember/0.43.1 PYTHON=python3 REMEMBER_DIR=D:\LastCampfire/.remember
+23:56:09 [extract] session 247f171c-fcf0-4776-9b64-a815693bef51
+23:56:10 [extract] 218 exchanges (4 human)
+23:56:11 [haiku] calling (branch: master)
+23:56:11 [haiku] ERROR: call-haiku error: [WinError 2] Не удается найти указанный файл
+23:56:12 [haiku] failure 1/3 on this span -- will retry next run

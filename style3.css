@@ -1,0 +1,15 @@
+/* v3/style3.css — минимальный стиль прототипа ИЗБУШКА v3.0 */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #060d16; color: #dfe9f2;
+  font: 14px/1.45 "Trebuchet MS", "Segoe UI", sans-serif; }
+#app { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 14px; }
+#game3 { width: 960px; max-width: 100%; height: auto; border: 1px solid #3a5163;
+  border-radius: 6px; background: #08111c; box-shadow: 0 12px 40px rgba(0,0,0,.55); }
+#legend { width: 960px; max-width: 100%; background: #0d1a28; border: 1px solid #2c4052;
+  border-radius: 6px; padding: 12px 16px; }
+#legend h1 { margin: 0 0 8px; font-size: 17px; color: #ffd9a0; letter-spacing: .5px; }
+#legend p { margin: 4px 0; }
+#legend .dim { color: #8ba3b8; font-size: 12px; margin-top: 8px; }
+kbd { display: inline-block; min-width: 18px; padding: 1px 5px; text-align: center;
+  background: #1b2c3d; border: 1px solid #46617a; border-bottom-width: 2px;
+  border-radius: 4px; font: 11px monospace; color: #cfe0ee; }

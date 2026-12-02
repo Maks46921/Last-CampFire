@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИЗБУШКА — прототип v3.5</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style3.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game3" width="960" height="600"></canvas>
+  <div id="legend">
+    <h1>ИЗБУШКА · прототип v3.5 (главы, походы, обстановка, день/ночь, механики v2)</h1>
+    <p><b>Общее:</b> <kbd>Q</kbd>/<kbd>E</kbd> или клик — курс · <b><kbd>Space</kbd> ДЕРЖАТЬ — изба идёт</b>
+       (иначе стоит; привал каждые 40 м, только когда все на борту) ·
+       <kbd>\</kbd> выйти/вернуться на крыльцо вдвоём · <kbd>1</kbd>…<kbd>6</kbd> станции/выбор ·
+       <kbd>7</kbd> Расчистка · <kbd>8</kbd> Вспышка · <kbd>0</kbd> мини-костёр ·
+       <kbd>Insert</kbd> временный корм · <kbd>F3</kbd> обстановка избы · <kbd>F4</kbd> летопись походов ·
+       <kbd>O</kbd> магазин · <kbd>H</kbd> бартер · <kbd>X</kbd> верстак · <kbd>M</kbd> карта ·
+       <kbd>Tab</kbd> рюкзак · <kbd>F1</kbd> помощь · <kbd>`</kbd> летопись (<kbd>.</kbd> фильтр) · <kbd>,</kbd> слот обстановки ·
+       <kbd>Esc</kbd>+<kbd>Backspace</kbd> пауза вдвоём · <kbd>B</kbd> фрагмент · <kbd>V</kbd> откат ·
+       <kbd>U</kbd> звук · <kbd>[</kbd>/<kbd>]</kbd> скорость</p>
+    <p><b>Печь (кто в комнате):</b> <kbd>-</kbd> Раздуть · <kbd>=</kbd> искры из трубы · <kbd>F2</kbd> прикрыть угли ·
+       <b>вдвоём:</b> <kbd>7</kbd>+<kbd>8</kbd> в пределах 0.5 с — перекрёстный рывок</p>
+    <p><b>Дровосек (P1):</b> <kbd>WASD</kbd> · <kbd>F</kbd> выйти/зайти · <kbd>N</kbd> ДЕРЖАТЬ сбор/поднять ·
+       <kbd>Shift</kbd> удар в конусе · <kbd>Z</kbd> блок · <kbd>P</kbd> съесть · <kbd>G</kbd> чинить ·
+       <kbd>R</kbd> лягание · <kbd>T</kbd> пинг · <kbd>CapsLock</kbd> красться</p>
+    <p><b>Искра (P2):</b> <kbd>↑←↓→</kbd> · <kbd>J</kbd> выйти/зайти · <kbd>'</kbd> ДЕРЖАТЬ сбор ·
+       <kbd>ShiftRight</kbd> удар+поджог · <kbd>9</kbd> перекат · <kbd>I</kbd> съесть · <kbd>K</kbd> чинить ·
+       <kbd>L</kbd> лягание · <kbd>Y</kbd> пинг · <kbd>End</kbd> красться</p>
+    <p class="dim">Холод и темнота действуют только снаружи. Уголь тратится на печь, шаг и голод избы;
+       лягание платит кормом из Гари. Встречи, магазин, бартер и верстак — общие решения пары
+       (механика не проверяет согласия, только разговор). Один в избе + один снаружи → экран делится по зоне.</p>
+  </div>
+</div>
+<script src="src/balance3.js"></script>
+<script src="src/world3.js"></script>
+<script src="src/gameplay3.js"></script>
+<script src="src/expansion3.js"></script>
+<script src="src/v2port3.js"></script>
+<script src="src/anim3.js"></script>
+<script src="src/art3.js"></script>
+<script src="src/audio3.js"></script>
+<script src="src/render3.js"></script>
+<script src="src/main3.js"></script>
+<script>LCF3.start();</script>
+</body>
+</html>
